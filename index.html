@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>DZ WATCH</title>
+</head>
+<body>
+  <!-- Navigation Bar Section -->
+<nav style="background-color: white;" class="flex flex-row justify-between items-center px-2 lg:px-10 py-2 lg:py-5 fixed top-4 lg:top-8 right-2 lg:right-8 left-2 lg:left-8 rounded-3xl shadow-lg">
+    <h1 class="text-xl lg:text-2xl font-semibold text-red-600"><span style="color: green;">DZ</span> WATCH</h1>
+    <ul class="flex flex-row gap-4 lg:gap-20">
+        <li class="text-lg font-semibold text-red-600 hover:text-green-600 cursor-pointer"><a href="#Home">Home</a></li>
+        <li class="text-lg font-semibold text-red-600 hover:text-green-600 cursor-pointer"><a href="#About">About</a></li>
+        <li class="text-lg font-semibold text-red-600 hover:text-green-600 cursor-pointer"><a href="#Products">Products</a></li>
+        <li class="text-lg font-semibold text-red-600 hover:text-green-600 cursor-pointer"><a href="#Contact">Contact</a></li>
+    </ul>
+  </nav> 
+  
+  <!-- Home Section -->
+<div style="background-image:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.5)), url(./assests/pexels-maksim-2181386-32815447.jpg);" class="h-screen bg-cover bg-center" id="Home">
+  <div class="flex flex-col items-start justify-center h-full p-10 gap-4">
+    <h1 class="text-center text-2xl lg:text-3xl text-red-600 font-bold"><span style="color: green;">DZ</span> WATCH</h1>
+  <P class="text-white font-semibold">Discover the perfect blend of luxury, precision, and elegance. <br> Timeless masterpieces crafted just for you.</P>
+  <a href="#Products" class="border-2-red-600 bg-red-600 text-white px-4 lg:px-6 py-3 lg:py-4 rounded-xl hover:bg-green-600 cursor-pointer shadow-lg">Explore Products</a>
+  </div>
+</div>
+     
+   <!-- About Section -->
+   <div id="About">
+ <h1 class=" text-center text-3xl font-semibold text-red-600 mb-16 mb-12">About Us</h1>
+    <div class="lg:grid grid-cols-2 gap-10 items-center">
+
+      <div>
+        <img class="rounded-2xl shadow-lg" src="./assests/pexels-tima-miroshnichenko-8327604.jpg" alt="Watch Image"></div>
+       <div>
+       <p class="font-semibold">At DZ WATCH, we don't just sell watches; we deliver pieces of art that reflect your personality and prestige. We focus on premium quality, absolute precision, and exceptional customer service to guarantee you the best experience.</p>
+       <br>
+       <h2 class="font-bold">Why Choose Us?</h2>
+       <h4 class="flex items-center gap-2 font-semibold"><i class="fa-solid fa-star text-yellow-500"></i> Premium Quality — Only the finest materials.</h4>
+       <h4 class="flex items-center gap-2 font-semibold"><i class="fa-solid fa-truck text-green-600"></i> Fast Delivery — Direct to your doorstep.</h4>
+       <h4 class="flex items-center gap-2 font-semibold"><i class="fa-solid fa-shield text-red-600"></i> Warranty Secured — Shop with total confidence.</h4>
+       </div>
+    </div>
+    
+   </div>
+    
+   <!-- Products Section -->
+    <div id="Products">
+      <h1 class=" text-center text-3xl font-semibold text-red-600 mb-16 mb-12">Our Products</h1>
+      
+<div class="lg:grid grid-cols-3 gap-6 items-center">
+  <div class="flex flex-col gap-2 bg-white shadow-xl rounded-xl hover:-translate-y-4">
+    <div><img class="h-70 w-full object-cover rounded-xl" src="./assests/Rolex.jpg" alt="Rolex Watch"></div>
+    <div class="font-semibold">Rolax Watch / 12,500$</div>
+    <div class="p-2"><a href="#Contact-Cart" class="border-2-red-600 bg-red-600 text-white px-4 py-2 rounded-xl hover:bg-green-600 cursor-pointer shadow-lg">Buy Now</a></div>
+  </div>
+
+   <div class="flex flex-col gap-2 bg-white shadow-xl rounded-xl hover:-translate-y-4">
+    <div><img class="h-70 w-full object-cover rounded-xl" src="./assests/Omega.jpg" alt="Omega Watch"></div>
+    <div class="font-semibold">Omega Watch / 5,800$</div>
+    <div class="p-2"><a href="#Contact-Cart" class="border-2-red-600 bg-red-600 text-white px-4 py-2 rounded-xl hover:bg-green-600 cursor-pointer shadow-lg">Buy Now</a></div>
+  </div>
+  
+   <div class="flex flex-col gap-2 bg-white shadow-xl rounded-xl hover:-translate-y-4">
+    <div><img class="h-70 w-full object-cover rounded-xl" src="./assests/Tissot.jpg" alt="Tissot Watch"></div>
+    <div class="font-semibold">Tissot Watch / 550$</div>
+    <div class="p-2"><a href="#Contact-Cart" class="border-2-red-600 bg-red-600 text-white px-4 py-2 rounded-xl hover:bg-green-600 cursor-pointer shadow-lg">Buy Now</a></div>
+  </div>
+
+</div>
+<br><br>
+<div class="lg:grid grid-cols-3 gap-6 items-center">
+  <div class="flex flex-col gap-2 bg-white shadow-xl rounded-xl hover:-translate-y-4">
+    <div><img class="h-70 w-full object-cover rounded-xl" src="./assests/Casio.jpg" alt="Casio Watch"></div>
+    <div class="font-semibold">Casio Watch / 45$</div>
+    <div class="p-2"><a href="#Contact-Cart" class="border-2-red-600 bg-red-600 text-white px-4 py-2 rounded-xl hover:bg-green-600 cursor-pointer shadow-lg">Buy Now</a></div>
+  </div>
+
+   <div class="flex flex-col gap-2 bg-white shadow-xl rounded-xl hover:-translate-y-4">
+    <div><img class="h-70 w-full object-cover rounded-xl" src="./assests/Seiko.jpg" alt="Seiko Watch"></div>
+    <div class="font-semibold">Seiko Watch / 550$</div>
+    <div class="p-2"><a href="#Contact-Cart" class="border-2-red-600 bg-red-600 text-white px-4 py-2 rounded-xl hover:bg-green-600 cursor-pointer shadow-lg">Buy Now</a></div>
+  </div>
+  
+   <div class="flex flex-col gap-2 bg-white shadow-xl rounded-xl hover:-translate-y-4">
+    <div><img class="h-70 w-full object-cover rounded-xl" src="./assests/Hublot.jpg" alt="Hublot Watch"></div>
+    <div class="font-semibold">Hublot Watch / 12,000$</div>
+    <div class="p-2"><a href="#Contact-Cart" class="border-2-red-600 bg-red-600 text-white px-4 py-2 rounded-xl hover:bg-green-600 cursor-pointer shadow-lg">Buy Now</a></div>
+  </div>
+</div>
+    </div>
+
+<!-- Contact Section -->
+<div id="Contact">
+   <h1 class=" text-center text-3xl font-semibold text-red-600 mb-16 mb-12">Contact Us</h1>
+   <div class="flex flex-col lg:grid grid-cols-2 gap-20 items-center">
+<div class="flex flex-col gap-4 p-6">
+  <h1 class="py-4 text-xl font-bold">To get in touch,please reach out via any of the following channels :</h1>
+  <a class="font-bold" href="tel:+213077241702277"><i class="fa-solid fa-phone text-[#25D366]"></i> Phone Number : +213  07 72 41 70 22 77</a>
+  <a class="font-bold" href="mailto:support.dz.watch@gmail.com"><i class="fa-solid fa-envelope text-[#EA4335]"></i> Email Address : support.dz.watch@gmail.com</a>
+  <a class="font-bold" href="#"><i class="fa-brands fa-facebook text-[#1877F2]"></i> Facebook Page : dz.watch.official</a>
+  <a class="font-bold" href="#"><i class="fa-brands fa-square-instagram bg-gradient-to-tr from-[#fçce34] via-[#ee2a7b] to-[#6228d7] bg-clip-text text-transparent text-xl"></i> Instagram Profile : @dz_watch</a>
+  <a class="font-bold" href="#"><i class="fa-brands fa-square-x-twitter text-[#000000]"></i> X/Twitter Profile : @DZ_Watch</a>
+</div>
+
+<div class="min-h-screen w-full bg-gray-50 flex items-center justify-center p-4" id="Contact-Cart">
+  <form action="" class="bg-white flex flex-col gap-4 p-8 rounded-2xl shadow-xl w-full max-w-lg">
+   <div class="flex flex-col bg-white gap-2 max-w-md max-auto shadow-sm bg-white">
+     <label class="font-bold" for="">Full Name :</label>
+    <input class="border border-black bg-gray-100 rounded-md w-full" type="text" placeholder="Enter Your Full Name">
+    <label class="font-bold" for="">Phone Number :</label>
+    <input class="border border-black bg-gray-100 rounded-md w-full" type="tel" name="" id="" placeholder="Enter Your Phone Number" maxlength="10">
+    <label class="font-bold" for="">Select Your Watch :</label>
+    <select class="border border-black bg-gray-100 rounded-md w-full" name="" id="">
+      <option value="" selected disabled>Watches</option>
+      <option value="">Rolax</option>
+      <option value="">Omega</option>
+      <option value="">Tissot</option>
+      <option value="">Casio</option>
+      <option value="">Seiko</option>
+      <option value="">Hublot</option>
+    </select>
+    <label class="font-bold" for="">Address :</label>
+    <input class="border border-black bg-gray-100 rounded-md w-full" type="text" placeholder="Enter Your Address">
+    <label class="font-bold" for="">Notes :</label>
+    <textarea class="border border-black bg-gray-100 rounded-md w-full" name="" id="" placeholder="Enter Any Special Notes Here ..."></textarea>
+    <input type="submit" value="Confirm Order" class="border-2-red-600 bg-red-600 text-white px-4 py-2 rounded-xl hover:bg-green-600 cursor-pointer shadow-lg">
+   </div>
+  </form>
+</div>
+   </div>
+</div>
+
+<!-- Footer Section -->
+ <footer class="bg-slate-900 text-gray-400 py-4 lg:py-8 border-t border-slate-800">
+  <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
+    
+    <!-- جهة الحقوق والكوبي رايت -->
+    <div class="text-sm text-center md:text-left">
+      <p>&copy; 2026 <span class="text-white font-semibold">DZ WATCH</span>. All rights reserved.</p>
+    </div>
+
+    <!-- جهة الروابط السريعة كاملة مكمولة -->
+    <div class="flex items-center space-x-6 text-sm">
+      <a href="#Home" class="hover:text-white transition">Home</a>
+      <a href="#About" class="hover:text-white transition">About</a>
+      <a href="#Products" class="hover:text-white transition">Products</a>
+      <a href="#Contact" class="hover:text-white transition">Contact</a>
+    </div>
+
+  </div>
+</footer>
+</body>
+</html>
